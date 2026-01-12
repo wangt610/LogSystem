@@ -1,0 +1,5 @@
+/home/wangt/LogSystem/build/CMakeFiles/rebuild_cache.dir
+/home/wangt/LogSystem/build/CMakeFiles/edit_cache.dir
+/home/wangt/LogSystem/build/test/CMakeFiles/rebuild_cache.dir
+/home/wangt/LogSystem/build/test/CMakeFiles/edit_cache.dir
+/home/wangt/LogSystem/build/test/CMakeFiles/main.dir

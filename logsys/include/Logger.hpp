@@ -23,22 +23,22 @@ class Logger{
     };
     LOG_LEVEL initLogLevel();
 }
-#define LOG_TRACE                                                \
+#define WT_LOG_TRACE                                                \
     if (wangt::Logger::GetLogLevel() <= wangt::LOG_LEVEL::TRACE) \
     wangt::Logger(wangt::LOG_LEVEL::TRACE, __FILE__, __func__, __LINE__).stream()
-#define LOG_DEBUG                                                \
+#define WT_LOG_DEBUG                                                \
     if (wangt::Logger::GetLogLevel() <= wangt::LOG_LEVEL::DEBUG) \
     wangt::Logger(wangt::LOG_LEVEL::DEBUG, __FILE__, __func__, __LINE__).stream()
-#define LOG_INFO                                                \
+#define WT_LOG_INFO                                                \
     if (wangt::Logger::GetLogLevel() <= wangt::LOG_LEVEL::INFO) \
     wangt::Logger(wangt::LOG_LEVEL::INFO, __FILE__, __func__, __LINE__).stream()
-#define LOG_WARN                                                \
+#define WT_LOG_WARN                                                \
     if (wangt::Logger::GetLogLevel() <= wangt::LOG_LEVEL::WARN) \
     wangt::Logger(wangt::LOG_LEVEL::WARN, __FILE__, __func__, __LINE__).stream()
-#define LOG_ERROR                                                \
+#define WT_LOG_ERROR                                                \
     if (wangt::Logger::GetLogLevel() <= wangt::LOG_LEVEL::ERROR) \
     wangt::Logger(wangt::LOG_LEVEL::ERROR, __FILE__, __func__, __LINE__).stream()
-#define LOG_FATAL                                                \
+#define WT_LOG_FATAL                                                \
     if (wangt::Logger::GetLogLevel() <= wangt::LOG_LEVEL::FATAL) \
     wangt::Logger(wangt::LOG_LEVEL::FATAL, __FILE__, __func__, __LINE__).stream()
 #endif 

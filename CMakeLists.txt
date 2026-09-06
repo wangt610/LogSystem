@@ -7,7 +7,7 @@ set(LOG_SOURCES
     ./logsys/src/Timestamp.cpp
 )
 
-add_library(muduo_log STATIC ${LOG_SOURCES})
+add_library(muduo_log SHARED ${LOG_SOURCES})
 
 target_include_directories(muduo_log
     PUBLIC

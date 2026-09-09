@@ -1,0 +1,49 @@
+2026/09/08/21:25:24.180272Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 30 SERVICE_NAME:SocialServiceRpc
+2026/09/08/21:25:24.180485Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:AddFriend
+2026/09/08/21:25:24.180550Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:HandleFriend
+2026/09/08/21:25:24.180573Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:ListFriends
+2026/09/08/21:25:24.180585Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:DeleteFriend
+2026/09/08/21:25:24.180597Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:AddBlacklist
+2026/09/08/21:25:24.180608Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:ListBlacklist
+2026/09/08/21:25:24.180619Z INFO /home/wangt/chat/src/mprpc/src/rpcprovider.cpp NotifyService 35 METHOD_NAME:RemoveBlacklist
+2026/09/08/21:25:24.180788Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp TcpServer 21 TcpServer [RpcProvider] created at 127.0.0.1:8003
+2026/09/08/21:25:24.210714Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp EventLoop 39 EventLoop created 0x7365791fcbd0
+2026/09/08/21:25:24.210831Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp loop 59 EventLoop 0x7365791fcbd0 start looping in thread 126879661020864
+2026/09/08/21:25:24.210955Z INFO /home/wangt/chat/src/NetWork/src/net/EventLoopThreadPool.cpp start 21 EventLoopThread #0 of pool 'RpcProvider-pool' started
+2026/09/08/21:25:24.211172Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp EventLoop 39 EventLoop created 0x7365789fbbd0
+2026/09/08/21:25:24.211233Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp loop 59 EventLoop 0x7365789fbbd0 start looping in thread 126879652628160
+2026/09/08/21:25:24.211253Z INFO /home/wangt/chat/src/NetWork/src/net/EventLoopThreadPool.cpp start 21 EventLoopThread #1 of pool 'RpcProvider-pool' started
+2026/09/08/21:25:24.211446Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp EventLoop 39 EventLoop created 0x73656bffebd0
+2026/09/08/21:25:24.211606Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp loop 59 EventLoop 0x73656bffebd0 start looping in thread 126879440828096
+2026/09/08/21:25:24.211617Z INFO /home/wangt/chat/src/NetWork/src/net/EventLoopThreadPool.cpp start 21 EventLoopThread #2 of pool 'RpcProvider-pool' started
+2026/09/08/21:25:24.211798Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp EventLoop 39 EventLoop created 0x73656b7fdbd0
+2026/09/08/21:25:24.211854Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp loop 59 EventLoop 0x73656b7fdbd0 start looping in thread 126879432435392
+2026/09/08/21:25:24.211874Z INFO /home/wangt/chat/src/NetWork/src/net/EventLoopThreadPool.cpp start 21 EventLoopThread #3 of pool 'RpcProvider-pool' started
+2026/09/08/21:25:24.211949Z INFO /home/wangt/chat/src/NetWork/src/net/Acceptor.cpp listen 37 Acceptor listening on 127.0.0.1:8003
+2026/09/08/21:25:24.211978Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp start 46 TcpServer [RpcProvider] started with 4 io thread(s)
+2026/09/08/21:25:24.212003Z INFO /home/wangt/chat/src/NetWork/src/core/EventLoop.cpp loop 59 EventLoop 0x7ffee94d8ae0 start looping in thread 126879706331200
+2026/09/08/21:25:36.109017Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#1] from 127.0.0.1:56070 -> ioLoop 0x7365791fcbd0
+2026/09/08/21:25:36.122696Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#2] from 127.0.0.1:56074 -> ioLoop 0x7365789fbbd0
+2026/09/08/21:25:36.124490Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#3] from 127.0.0.1:56080 -> ioLoop 0x73656bffebd0
+2026/09/08/21:25:36.124845Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#4] from 127.0.0.1:56088 -> ioLoop 0x73656b7fdbd0
+2026/09/08/21:25:36.125677Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#5] from 127.0.0.1:56092 -> ioLoop 0x7365791fcbd0
+2026/09/08/21:25:36.132578Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#6] from 127.0.0.1:56096 -> ioLoop 0x7365789fbbd0
+2026/09/08/21:25:36.133576Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#7] from 127.0.0.1:56108 -> ioLoop 0x73656bffebd0
+2026/09/08/21:25:36.134229Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#8] from 127.0.0.1:56116 -> ioLoop 0x73656b7fdbd0
+2026/09/08/21:25:36.134823Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#9] from 127.0.0.1:56122 -> ioLoop 0x7365791fcbd0
+2026/09/08/21:25:36.135466Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#10] from 127.0.0.1:56130 -> ioLoop 0x7365789fbbd0
+2026/09/08/21:25:36.135960Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#11] from 127.0.0.1:56134 -> ioLoop 0x73656bffebd0
+2026/09/08/21:25:36.141897Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#12] from 127.0.0.1:56150 -> ioLoop 0x73656b7fdbd0
+2026/09/08/21:25:36.146332Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#13] from 127.0.0.1:56158 -> ioLoop 0x7365791fcbd0
+2026/09/08/21:25:36.147218Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#14] from 127.0.0.1:56170 -> ioLoop 0x7365789fbbd0
+2026/09/08/21:25:36.148437Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#15] from 127.0.0.1:56186 -> ioLoop 0x73656bffebd0
+2026/09/08/21:25:36.149554Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#16] from 127.0.0.1:56202 -> ioLoop 0x73656b7fdbd0
+2026/09/08/21:25:36.149840Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#17] from 127.0.0.1:56212 -> ioLoop 0x7365791fcbd0
+2026/09/08/21:25:36.155136Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#18] from 127.0.0.1:56220 -> ioLoop 0x7365789fbbd0
+2026/09/08/21:25:36.155932Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#19] from 127.0.0.1:56222 -> ioLoop 0x73656bffebd0
+2026/09/08/21:25:36.166231Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#20] from 127.0.0.1:56232 -> ioLoop 0x73656b7fdbd0
+2026/09/08/21:25:36.167275Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#21] from 127.0.0.1:56234 -> ioLoop 0x7365791fcbd0
+2026/09/08/21:25:36.168142Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#22] from 127.0.0.1:56246 -> ioLoop 0x7365789fbbd0
+2026/09/08/21:25:36.174719Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#23] from 127.0.0.1:56254 -> ioLoop 0x73656bffebd0
+2026/09/08/21:25:36.181615Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#24] from 127.0.0.1:56256 -> ioLoop 0x73656b7fdbd0
+2026/09/08/21:25:36.182481Z INFO /home/wangt/chat/src/NetWork/src/net/TcpServer.cpp handleNewConnection 77 new connection [RpcProvider#25] from 127.0.0.1:56258 -> ioLoop 0x7365791fcbd0
